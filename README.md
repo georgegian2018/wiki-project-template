@@ -1,5 +1,12 @@
 # [Project] Wiki Template
 
+![Markdown](https://img.shields.io/badge/Format-Markdown-blueviolet)
+![Templates](https://img.shields.io/badge/Templates-Available-brightgreen)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Type](https://img.shields.io/badge/Type-Professional%20Wiki-blue)  
+![Use](https://img.shields.io/badge/Use-Non--Commercial%20Only-critical)
+![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey)
+
 This is a wiki template. I believe this is the minimum documentation each project should have.
 
 The structure of the repository is as shown below:
